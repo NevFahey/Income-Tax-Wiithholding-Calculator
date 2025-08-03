@@ -1,0 +1,28 @@
+Income Tax Calculator Pseudocode
+
+Start of the program
+Import and scan scanner in
+
+Prompt user to enter their weekly income and store answer as double
+
+Declare taxRate variable as double
+
+Use if-else-if structure to categorize income bracket
+if income is less than 500 then
+	taxRate = 0.10
+else if income is less than 1500 then
+	taxRate = 0.15
+else if income is less than 2500 then
+	taxRate = 0.20
+else
+	taxRate = .30
+	
+calculate the taxwithhel by multiplying income * taxRate
+set answer equal to taxWithheld
+
+display results to the console / user
+"Weekly tax rate of ?"
+"Withheld amount this week ?"
+
+close scanner
+end of program
